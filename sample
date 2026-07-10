@@ -1,0 +1,60 @@
+Renewable-Energy-Portal/
+├── index.html
+├── README.md
+├── .htaccess
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── auth.css
+│   │   ├── dashboard.css
+│   │   └── admin.css
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── charts.js
+│   │   ├── validation.js
+│   │   └── reports.js
+│   ├── images/
+│   │   ├── logo.png
+│   │   ├── hero-energy.jpg
+│   │   └── icons/
+│   └── vendor/
+├── includes/
+│   ├── db.php
+│   ├── config.php
+│   ├── auth.php
+│   ├── session.php
+│   ├── functions.php
+│   ├── header.php
+│   ├── footer.php
+│   └── flash.php
+├── authentication/
+│   ├── login.php
+│   ├── register.php
+│   ├── login_process.php
+│   ├── register_process.php
+│   └── logout.php
+├── dashboard/
+│   └── dashboard.php
+├── energy/
+│   ├── add_energy.php
+│   ├── view_energy.php
+│   ├── edit_energy.php
+│   ├── delete_energy.php
+│   └── energy_list.php
+├── admin/
+│   ├── index.php
+│   ├── manage_users.php
+│   ├── manage_sources.php
+│   ├── reports.php
+│   ├── logs.php
+│   └── analytics.php
+├── reports/
+│   ├── daily_report.php
+│   ├── monthly_report.php
+│   ├── yearly_report.php
+│   ├── export_pdf.php
+│   └── export_excel.php
+├── database/
+│   ├── schema.sql
+│   └── sample_data.sql
+└── uploads/
